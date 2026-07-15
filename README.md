@@ -28,6 +28,15 @@ pnpm dev
 
 浏览器打开 Vite 输出的本地地址即可。
 
+## 构建与部署
+
+```bash
+npm run build
+npm run preview
+```
+
+`dist/` 中的资源使用相对路径，可以部署在域名根目录或任意子目录。请通过 Nginx、对象存储静态托管或 `npm run preview` 访问，不要直接双击 `dist/index.html`；浏览器会限制 `file://` 页面加载 ES Module 和 PDF Worker。
+
 ## 验证
 
 ```bash
